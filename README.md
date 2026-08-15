@@ -1,86 +1,157 @@
-# AI Email Generator
+# 🚀 AI Email Generator
 
-An AI-powered email generation backend built with Spring Boot and the Google Gemini API.
+An AI-powered Email Generator Backend built using **Java Spring Boot** and the **Google Gemini API**. This application generates professional email content based on user input through REST APIs.
 
-## Features
+---
 
-- Generate professional emails using AI
-- REST API built with Spring Boot
-- Gemini API integration
-- Environment variable support for API keys
-- Ready for Docker deployment
+## 📌 Features
 
-## Tech Stack
+- ✨ AI-powered email generation
+- 🤖 Google Gemini API integration
+- ⚡ RESTful API using Spring Boot
+- 🔐 Secure API key management using Environment Variables
+- 📦 Maven project structure
+- ☁️ Ready for Docker & CI/CD deployment
+
+---
+
+## 🛠️ Tech Stack
 
 - Java 21
 - Spring Boot
 - Maven
 - Google Gemini API
+- REST API
 - Git & GitHub
 
-## Project Structure
+---
+
+## 📂 Project Structure
 
 ```
-src/
-pom.xml
-README.md
+AI-Email-Generator
+│
+├── src
+│   ├── main
+│   └── test
+│
+├── pom.xml
+├── README.md
+├── .gitignore
+└── mvnw
 ```
 
-## Prerequisites
+---
+
+## ⚙️ Prerequisites
+
+Before running the project, install:
 
 - Java 21
 - Maven
+- Git
 - Gemini API Key
 
-## Environment Variable
+---
 
-Set the following environment variable before running:
+## 🔑 Environment Variable
 
-```text
-GEMINI_API_KEY=your_api_key
+Create an environment variable named:
+
+```
+GEMINI_API_KEY=YOUR_API_KEY
 ```
 
-## Run Locally
+Do **not** hardcode your API key inside the source code.
 
-Clone the repository:
+---
+
+## ▶️ Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/<repository-name>.git
+git clone https://github.com/RUTU-J/AI-Email-Generator.git
 ```
 
-Go to the project directory:
+Move into the project directory:
 
 ```bash
-cd <repository-name>
+cd AI-Email-Generator
 ```
 
-Run the project:
+---
+
+## ▶️ Run the Application
+
+Using Maven:
 
 ```bash
 mvn spring-boot:run
 ```
 
-The application will start at:
+or
 
-```text
+```bash
+./mvnw spring-boot:run
+```
+
+The application starts on:
+
+```
 http://localhost:8080
 ```
 
-## API Endpoint
+---
 
-Example:
+## 📡 API Endpoint
 
-```http
+Example endpoint:
+
+```
 POST /api/email/generate
 ```
 
-## Future Improvements
+Example Request:
 
-- Docker support
-- CI/CD with GitHub Actions
-- AWS EC2 deployment
-- Kubernetes deployment
+```json
+{
+  "subject": "Leave Application",
+  "tone": "Professional",
+  "purpose": "Request leave for 2 days"
+}
+```
 
-## Author
+---
+
+## 📈 Future Improvements
+
+- Docker Support
+- Docker Compose
+- GitHub Actions CI/CD
+- AWS EC2 Deployment
+- Nginx Reverse Proxy
+- Kubernetes Deployment
+- Monitoring & Logging
+
+---
+
+## 📚 Learning Objectives
+
+This project is part of my learning journey in:
+
+- Spring Boot
+- REST APIs
+- Docker
+- CI/CD
+- Cloud Deployment
+- DevOps Fundamentals
+
+---
+
+## 👨‍💻 Author
 
 **Rutuja Khade**
+
+GitHub: https://github.com/RUTU-J
+
+---
+
